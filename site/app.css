@@ -1,0 +1,203 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #f4f4f4;
+  color: #222;
+  line-height: 1.5;
+}
+
+.top-nav {
+  background-color: #1a1a1a;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 24px;
+  border-bottom: 3px solid #c62828;
+}
+
+.nav-brand {
+  font-size: 1.25rem;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+.nav-links a {
+  color: #ddd;
+  text-decoration: none;
+  margin-left: 18px;
+  font-weight: bold;
+  padding: 6px 10px;
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+  color: #fff;
+  background-color: #c62828;
+  border-radius: 4px;
+}
+
+.hero-banner {
+  background-color: #c62828;
+  color: #fff;
+  text-align: center;
+  padding: 48px 20px;
+}
+
+.hero-banner h1 {
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+
+.hero-banner p {
+  max-width: 700px;
+  margin: 0 auto 24px;
+}
+
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.container {
+  max-width: 960px;
+  margin: 28px auto;
+  padding: 0 16px;
+}
+
+.card {
+  background: #fff;
+  border: 2px solid #222;
+  border-radius: 0;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.card h2 {
+  color: #c62828;
+  margin-bottom: 14px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 8px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  font-weight: bold;
+  font-size: 0.9rem;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+input, select, textarea {
+  padding: 10px;
+  border: 1px solid #555;
+  border-radius: 0;
+  font-size: 0.95rem;
+}
+
+.btn-primary,
+.btn-secondary {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 999px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+  font-size: 1rem;
+}
+
+.btn-primary {
+  background-color: #c62828;
+  color: #fff;
+}
+
+.hero-banner .btn-primary {
+  background-color: #1a1a1a;
+  color: #fff;
+}
+
+.btn-secondary {
+  background-color: #fff;
+  color: #1a1a1a;
+  border: 2px solid #1a1a1a;
+}
+
+.estimate-result {
+  font-size: 1.15rem;
+  font-weight: bold;
+  color: #c62828;
+  margin: 12px 0 16px;
+}
+
+.testimonial {
+  border-left: 4px solid #c62828;
+  padding-left: 14px;
+  margin-bottom: 14px;
+}
+
+details {
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+summary {
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.login-card {
+  max-width: 440px;
+  margin: 40px auto;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.dashboard-block {
+  border-top: 1px solid #ddd;
+  padding-top: 16px;
+  margin-top: 16px;
+}
+
+.hidden {
+  display: none;
+}
+
+.status-msg {
+  margin-top: 12px;
+  font-weight: bold;
+  color: #1b5e20;
+}
+
+.status-msg.error {
+  color: #c62828;
+}
+
+.site-footer {
+  text-align: center;
+  padding: 20px;
+  background: #1a1a1a;
+  color: #ccc;
+  margin-top: 40px;
+}

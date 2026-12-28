@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Owner Login & Controls | JJ Hogan Towing</title>
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+  <nav class="top-nav">
+    <div class="nav-brand">JJ Hogan Towing</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="careers.html">Careers</a>
+      <a href="owner.html" class="active">Owner Login</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section id="login-section" class="card login-card">
+      <h2>Owner Portal</h2>
+      <p>Enter the owner password to see recent phone calls and online requests.</p>
+      <form id="owner-login-form">
+        <label>
+          Password
+          <input type="password" id="owner-pass" placeholder="Owner password" required />
+        </label>
+        <button type="submit" class="btn-primary">Log In</button>
+      </form>
+      <p id="login-error" class="status-msg error"></p>
+    </section>
+
+    <section id="owner-dashboard" class="card hidden">
+      <div class="dashboard-header">
+        <h2>Recent Calls &amp; Requests</h2>
+        <button id="logout-btn" class="btn-secondary">Log Out</button>
+      </div>
+      <p id="calls-status" class="status-msg"></p>
+      <div id="calls-list"></div>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
