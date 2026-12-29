@@ -15,5 +15,5 @@ services:
   - type: web
     name: jjhogantowing
     runtime: static
-    buildCommand: mkdir -p public/js && cp web.html public/index.html && cp app.css public/ && cp js/app.js public/js/
+    buildCommand: mkdir -p public && cp -r *.html *.css js public/ && cp web.html public/index.html && (cp -r images img assets public/ 2>/dev/null || true)
     staticPublishPath: public
