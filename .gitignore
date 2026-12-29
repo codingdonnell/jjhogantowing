@@ -1,4 +1,6 @@
-.env
 __pycache__/
-*.pyc
-tow_calls.jsonl
+*.py[cod]
+.env
+.venv/
+venv/
+public/

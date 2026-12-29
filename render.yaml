@@ -1,27 +1,19 @@
 services:
+  # Flask app: serves the site and the /api endpoints
   - type: web
     name: jjhogan-api
     runtime: python
     plan: free
-    rootDir: backend
     buildCommand: pip install -r requirements.txt
-    startCommand: gunicorn app:app --workers 1 --threads 4 --bind 0.0.0.0:$PORT
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT
     envVars:
-      - key: PYTHON_VERSION
-        value: 3.12.7
-      - key: VAPI_ASSISTANT_ID
-        value: 60d84772-b793-47c7-83ef-423e931a9ed4
-      - key: ALLOWED_ORIGINS
-        value: https://jjhogantowing.com,https://www.jjhogantowing.com,https://jjhogantowing.onrender.com
       - key: NOTIFY_URL
         sync: false
-      - key: OWNER_PASSWORD
-        sync: false
-      - key: VAPI_PRIVATE_KEY
-        sync: false
+      - key: ALLOWED_ORIGINS
+        value: https://jjhogantowing.com,https://www.jjhogantowing.com,https://jjhogantowing.onrender.com
+  # Fast static copy of the site (never sleeps); forms call jjhogan-api
   - type: web
     name: jjhogantowing
     runtime: static
-    rootDir: site
-    staticPublishPath: .
-    buildCommand: echo "static site"
+    buildCommand: mkdir -p public/js && cp web.html public/index.html && cp app.css public/ && cp js/app.js public/js/
+    staticPublishPath: public
